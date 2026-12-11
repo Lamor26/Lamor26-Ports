@@ -1,0 +1,6 @@
+version: 1.2.6
+engine: Android
+geraete: Anbernic RG34XX-SP (Knulli), R36S (dArkOS)
+aufloesung: 640x480, 720x480
+beschreibung_de: Der vierte Teil von Gamevils Action-RPG-Reihe für Mobilgeräte. Erkunde Städte und Dungeons, kämpfe in Echtzeit, lerne Fähigkeiten und sammle Ausrüstung. Läuft offline.
+installation_de: Installiere Zenonia 4 (Version 1.2.6, Paket com.gamevil.zenonia4.global, kostenlos) aus Google Play auf einem Android-Gerät. Kopiere die APK auf den PC, zum Beispiel mit `adb shell pm path com.gamevil.zenonia4.global` und `adb pull` auf den ausgegebenen Pfad, und lege sie nach `ports/zenonia4/gamedata/` (jeder Dateiname mit .apk geht).

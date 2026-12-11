@@ -1,0 +1,6 @@
+version: 1.3.0
+engine: Android
+download: nein
+beschreibung_de: Der fünfte Teil von Gamevils Action-RPG-Reihe für Mobilgeräte. Wähle eine von vier Klassen, erkunde Städte und Dungeons, kämpfe in Echtzeit und sammle Ausrüstung.
+installation_de: Der Port ist noch in Arbeit.
+installation_en: The port is still in progress.

@@ -1,0 +1,5 @@
+version: 392
+engine: box64
+beschreibung_de: Pepper Grinder ist ein seitlich scrollender Action-Plattformer. Pepper bohrt sich mit ihrem Bohrer Grinder durch Sand, Erde und Wasser, um ihren gestohlenen Schatz zurückzuholen.
+installation_de: Kaufe das Spiel auf GOG und kopiere den Linux-Installer (.sh, Version 392) nach `ports/peppergrinder/gamedata/`. Der erste Start entpackt und patcht ihn.
+download: nein

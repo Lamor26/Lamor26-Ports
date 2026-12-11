@@ -1,0 +1,5 @@
+version: 2.4.3
+engine: HTML5
+beschreibung_de: Survival-Spiel in 2D von oben. Suche Essen, Waffen und Ausrüstung, kämpfe gegen Zombies und andere Überlebende und bleib so lange wie möglich am Leben. Drei Starter zur Wahl: 30fps (fest und gleichmäßig), Free (ohne Begrenzung) oder 60fps (mit Zwischenbildern).
+installation_de: Kopiere deine Mini-DayZ-APK oder -IPA nach `ports/minidayz/install/`. Die Spieldateien werden beim ersten Start entpackt. Starte mit einem der drei Starter (30fps, Free oder 60fps).
+download: nein

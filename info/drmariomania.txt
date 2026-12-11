@@ -1,0 +1,3 @@
+version: 1.4.1
+beschreibung_de: Dr. Mario Mania ist ein zu 100 % inoffizielles Fan-Spiel nach der Dr.-Mario-Reihe. Beseitige alle Viren im Glas mit fallenden Pillen – mit Halte-Slot, eigenen Farben, lokalem Mehrspieler für bis zu 4 Spieler, Level-Editor und mehreren Spielarten.
+installation_de: Sofort spielbar, keine weiteren Dateien nötig.

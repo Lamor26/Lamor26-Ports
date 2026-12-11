@@ -1,0 +1,13 @@
+# Eine Zeile pro Port: status | zip-name. Die Reihenfolge hier ist die Reihenfolge auf der Seite.
+#
+# Status: fertig (grün), in arbeit (orange), testversion (blau), geplant (grau)
+# Das ZIP liegt lokal in zips/<zip-name>.zip (nicht im Git); Titel, Beschreibung, Bilder und Steuerung kommen daraus.
+# Weitere Angaben pro Port (Spielversion, Engine, deutsche Texte, getestete Geräte): info/<zip-name>.txt
+# Deutsche Steuerung: info/<zip-name>.steuerung_de.md
+# Eigene Bilder statt der Bilder aus dem ZIP: bilder/<zip-name>/screenshot.png oder cover.png
+
+fertig    | zenonia4
+in arbeit | zenonia5
+fertig    | drmariomania
+in arbeit | peppergrinder
+in arbeit | minidayz

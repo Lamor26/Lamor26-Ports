@@ -1,0 +1,30 @@
+# Kopiere diese Datei nach info/<zip-name>.txt (z. B. info/darkember.txt).
+# Alles ist optional. Zeilen mit # werden ignoriert, mehrere Einträge mit Komma trennen.
+
+# Spielversion, mit der der Port gebaut und getestet wurde (mit Quelle)
+# version: 1.2.6
+
+# Titel, falls der Name aus dem ZIP nicht passt
+# titel: Pikmin 2
+
+# Engine-Anzeige, falls die automatische Erkennung nicht passt
+# engine: Android
+
+# Download anbieten (Standard ja). "nein" für Ports, die noch nicht weitergegeben werden.
+# download: nein
+
+# Deutsche Texte (die englischen kommen aus port.json im ZIP)
+# beschreibung_de: Ein Action-RPG ...
+# installation_de: Kaufe das Spiel ...
+
+# Änderungen, mit Semikolon getrennt (aenderungen_de / aenderungen_en für zwei Sprachen)
+# aenderungen: Bildrate verbessert; Steuerung angepasst
+
+# Link zur PortMaster-Seite (leer lassen, wenn der Port dort noch nicht gelistet ist)
+# portmaster: https://portmaster.games/
+
+# Getestete Geräte, mit der Firmware in Klammern
+# geraete: Anbernic RG35XX H (muOS), R36S (dArkOS)
+
+# Getestete Auflösungen. Mögliche Einträge: 480x320, 640x480, 720x480, 720x720, 1280x720
+# aufloesung: 640x480, 720x480
