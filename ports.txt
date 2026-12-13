@@ -10,4 +10,4 @@ fertig    | zenonia4
 in arbeit | zenonia5
 fertig    | drmariomania
 in arbeit | peppergrinder
-in arbeit | minidayz
+testversion | minidayz

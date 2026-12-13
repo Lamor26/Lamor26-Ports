@@ -6,27 +6,32 @@
 
 <img src="screenshot.png" width="640" alt="Mini DayZ">
 
-<i>Noch kein Download: Der Port ist noch in Arbeit.</i>
+<a href="https://github.com/Lamor26/Lamor26-Ports/releases/download/minidayz/minidayz.zip"><img src="../../assets/download-minidayz-de.svg" alt="Herunterladen (48,0 MB)"></a>
 
 </div>
 
-Survival-Spiel in 2D von oben. Suche Essen, Waffen und Ausrüstung, kämpfe gegen Zombies und andere Überlebende und bleib so lange wie möglich am Leben. Drei Starter zur Wahl: 30fps (fest und gleichmäßig), Free (ohne Begrenzung) oder 60fps (mit Zwischenbildern).
+Survival-Spiel in 2D von oben. Suche Essen, Waffen und Ausrüstung, kämpfe gegen Zombies und andere Überlebende und bleib so lange wie möglich am Leben. Fest auf 30 fps. Geräte mit 1 GB RAM: experimentell, braucht zram.
 
 <div align="center">
 
 <table align="center">
-<tr><td><b>Status</b></td><td><img src="../../assets/status-in-arbeit-de.svg" alt="In Arbeit"></td></tr>
+<tr><td><b>Status</b></td><td><img src="../../assets/status-testversion-de.svg" alt="Testversion"></td></tr>
 <tr><td><b>Version</b></td><td>2.4.3</td></tr>
 <tr><td><b>Engine</b></td><td>HTML5</td></tr>
 <tr><td><b>Entwickler</b></td><td>Bohemia Interactive</td></tr>
 <tr><td><b>Spieldateien</b></td><td>nicht enthalten</td></tr>
+<tr><td><b>Getestet auf</b></td><td>Anbernic RG34XX-SP (Knulli), R36S (dArkOS)</td></tr>
+<tr><td><b>Größe</b></td><td>48,0 MB</td></tr>
+<tr><td><b>Aktualisiert</b></td><td>13.12.2026</td></tr>
+<tr><td><b>MD5</b></td><td><code>99d79119a88451c81e818106bf7063d1</code></td></tr>
 </table>
 
 </div>
 
 ## Installation
 
-Kopiere deine Mini-DayZ-APK oder -IPA nach `ports/minidayz/install/`. Die Spieldateien werden beim ersten Start entpackt. Starte mit einem der drei Starter (30fps, Free oder 60fps).
+1. Die heruntergeladene Datei ungeöffnet nach `PortMaster/autoinstall/` auf der SD-Karte kopieren und PortMaster starten.
+2. Kopiere deine eigene Mini-DayZ-APK nach `ports/minidayz/install/` (nur eine Datei). Die Spieldateien werden beim ersten Start entpackt, das dauert etwa eine Minute.
 
 <h2 align="center">Steuerung</h2>
 
@@ -38,7 +43,7 @@ Kopiere deine Mini-DayZ-APK oder -IPA nach `ports/minidayz/install/`. Die Spield
 <tr><td>Rechter Stick / D-Pad</td><td>Zeiger (Menüs, Inventar)</td></tr>
 <tr><td>A</td><td>Benutzen, halten und bewegen zum Ziehen von Gegenständen</td></tr>
 <tr><td>B</td><td>Angriff</td></tr>
-<tr><td>X / L3</td><td>Inventar</td></tr>
+<tr><td>X</td><td>Inventar</td></tr>
 <tr><td>Y</td><td>Nachladen</td></tr>
 <tr><td>L1</td><td>Waffe wechseln</td></tr>
 <tr><td>R1</td><td>Zielen</td></tr>
@@ -46,11 +51,32 @@ Kopiere deine Mini-DayZ-APK oder -IPA nach `ports/minidayz/install/`. Die Spield
 <tr><td>L2</td><td>Steuerung anzeigen</td></tr>
 <tr><td>Start</td><td>Einstellungen</td></tr>
 <tr><td>Select</td><td>Notizbuch / Karte</td></tr>
-<tr><td>Menu (FN)</td><td>Zeiger ein/aus</td></tr>
+<tr><td>Menu (FN) / R3</td><td>Zeiger ein/aus</td></tr>
 <tr><td>Start + Select</td><td>Beenden</td></tr>
 </table>
 
 <p>Die Tasten lassen sich in <code>ports/minidayz/conf/controls.ini</code> ändern.</p>
+
+</div>
+
+<h2 align="center">Getestet</h2>
+
+<div align="center">
+
+<table align="center">
+<tr><th>Gerät</th><th>Firmware</th></tr>
+<tr><td>Anbernic RG34XX-SP</td><td>Knulli</td></tr>
+<tr><td>R36S</td><td>dArkOS</td></tr>
+</table>
+
+<table align="center">
+<tr><th>Auflösung</th><th></th></tr>
+<tr><td>480x320</td><td>–</td></tr>
+<tr><td>640x480</td><td>✅</td></tr>
+<tr><td>720x480</td><td>✅</td></tr>
+<tr><td>720x720</td><td>–</td></tr>
+<tr><td>1280x720+</td><td>–</td></tr>
+</table>
 
 </div>
 

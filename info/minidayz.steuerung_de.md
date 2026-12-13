@@ -4,7 +4,7 @@
 | Rechter Stick / D-Pad | Zeiger (Menüs, Inventar) |
 | A | Benutzen, halten und bewegen zum Ziehen von Gegenständen |
 | B | Angriff |
-| X / L3 | Inventar |
+| X | Inventar |
 | Y | Nachladen |
 | L1 | Waffe wechseln |
 | R1 | Zielen |
@@ -12,7 +12,7 @@
 | L2 | Steuerung anzeigen |
 | Start | Einstellungen |
 | Select | Notizbuch / Karte |
-| Menu (FN) | Zeiger ein/aus |
+| Menu (FN) / R3 | Zeiger ein/aus |
 | Start + Select | Beenden |
 
 Die Tasten lassen sich in `ports/minidayz/conf/controls.ini` ändern.

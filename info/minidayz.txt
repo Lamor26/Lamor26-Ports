@@ -1,5 +1,7 @@
 version: 2.4.3
 engine: HTML5
-beschreibung_de: Survival-Spiel in 2D von oben. Suche Essen, Waffen und Ausrüstung, kämpfe gegen Zombies und andere Überlebende und bleib so lange wie möglich am Leben. Drei Starter zur Wahl: 30fps (fest und gleichmäßig), Free (ohne Begrenzung) oder 60fps (mit Zwischenbildern).
-installation_de: Kopiere deine Mini-DayZ-APK oder -IPA nach `ports/minidayz/install/`. Die Spieldateien werden beim ersten Start entpackt. Starte mit einem der drei Starter (30fps, Free oder 60fps).
-download: nein
+geraete: Anbernic RG34XX-SP (Knulli), R36S (dArkOS)
+aufloesung: 640x480, 720x480
+beschreibung_de: Survival-Spiel in 2D von oben. Suche Essen, Waffen und Ausrüstung, kämpfe gegen Zombies und andere Überlebende und bleib so lange wie möglich am Leben. Fest auf 30 fps. Geräte mit 1 GB RAM: experimentell, braucht zram.
+beschreibung_en: Top-down 2D survival game. Scavenge for food, weapons and gear, fight zombies and other survivors and stay alive as long as you can. Locked to 30 fps. Devices with 1 GB of RAM: experimental, needs zram.
+installation_de: Kopiere deine eigene Mini-DayZ-APK nach `ports/minidayz/install/` (nur eine Datei). Die Spieldateien werden beim ersten Start entpackt, das dauert etwa eine Minute.
