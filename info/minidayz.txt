@@ -1,7 +1,7 @@
-version: 2.4.3
+version: 2.4.3, 2.3.3 (Android), 1.4.0 (iOS)
 engine: HTML5
 geraete: Anbernic RG34XX-SP (Knulli), R36S (dArkOS)
 aufloesung: 640x480, 720x480
 beschreibung_de: Survival-Spiel in 2D von oben. Suche Essen, Waffen und Ausrüstung, kämpfe gegen Zombies und andere Überlebende und bleib so lange wie möglich am Leben. Fest auf 30 fps. Geräte mit 1 GB RAM: experimentell, braucht zram.
 beschreibung_en: Top-down 2D survival game. Scavenge for food, weapons and gear, fight zombies and other survivors and stay alive as long as you can. Locked to 30 fps. Devices with 1 GB of RAM: experimental, needs zram.
-installation_de: Kopiere deine eigene Mini-DayZ-APK nach `ports/minidayz/install/` (nur eine Datei). Die Spieldateien werden beim ersten Start entpackt, das dauert etwa eine Minute.
+installation_de: Kopiere deine eigene Mini-DayZ-APK (Android) oder -IPA (iOS) nach `ports/minidayz/install/` (nur eine Datei). Die offizielle Version gibt es kostenlos im App Store: [Mini DAYZ: Zombie Survival](https://apps.apple.com/us/app/mini-dayz-zombie-survival/id1141343378). Die Spieldateien werden beim ersten Start entpackt, das dauert etwa eine Minute.

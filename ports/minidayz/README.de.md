@@ -16,14 +16,14 @@ Survival-Spiel in 2D von oben. Suche Essen, Waffen und Ausrüstung, kämpfe gege
 
 <table align="center">
 <tr><td><b>Status</b></td><td><img src="../../assets/status-testversion-de.svg" alt="Testversion"></td></tr>
-<tr><td><b>Version</b></td><td>2.4.3</td></tr>
+<tr><td><b>Version</b></td><td>2.4.3, 2.3.3 (Android), 1.4.0 (iOS)</td></tr>
 <tr><td><b>Engine</b></td><td>HTML5</td></tr>
 <tr><td><b>Entwickler</b></td><td>Bohemia Interactive</td></tr>
-<tr><td><b>Spieldateien</b></td><td>nicht enthalten</td></tr>
+<tr><td><b>Spieldateien</b></td><td>nicht enthalten · <a href="https://apps.apple.com/us/app/mini-dayz-zombie-survival/id1141343378">apps.apple.com</a></td></tr>
 <tr><td><b>Getestet auf</b></td><td>Anbernic RG34XX-SP (Knulli), R36S (dArkOS)</td></tr>
 <tr><td><b>Größe</b></td><td>48,0 MB</td></tr>
 <tr><td><b>Aktualisiert</b></td><td>13.12.2026</td></tr>
-<tr><td><b>MD5</b></td><td><code>99d79119a88451c81e818106bf7063d1</code></td></tr>
+<tr><td><b>MD5</b></td><td><code>03bbfb328b0eb875b3c07d297e25ac4f</code></td></tr>
 </table>
 
 </div>
@@ -31,7 +31,7 @@ Survival-Spiel in 2D von oben. Suche Essen, Waffen und Ausrüstung, kämpfe gege
 ## Installation
 
 1. Die heruntergeladene Datei ungeöffnet nach `PortMaster/autoinstall/` auf der SD-Karte kopieren und PortMaster starten.
-2. Kopiere deine eigene Mini-DayZ-APK nach `ports/minidayz/install/` (nur eine Datei). Die Spieldateien werden beim ersten Start entpackt, das dauert etwa eine Minute.
+2. Kopiere deine eigene Mini-DayZ-APK (Android) oder -IPA (iOS) nach `ports/minidayz/install/` (nur eine Datei). Die offizielle Version gibt es kostenlos im App Store: [Mini DAYZ: Zombie Survival](https://apps.apple.com/us/app/mini-dayz-zombie-survival/id1141343378). Die Spieldateien werden beim ersten Start entpackt, das dauert etwa eine Minute.
 
 <h2 align="center">Steuerung</h2>
 
