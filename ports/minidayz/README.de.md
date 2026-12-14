@@ -22,8 +22,8 @@ Survival-Spiel in 2D von oben. Suche Essen, Waffen und Ausrüstung, kämpfe gege
 <tr><td><b>Spieldateien</b></td><td>nicht enthalten · <a href="https://apps.apple.com/us/app/mini-dayz-zombie-survival/id1141343378">apps.apple.com</a></td></tr>
 <tr><td><b>Getestet auf</b></td><td>Anbernic RG34XX-SP (Knulli), R36S (dArkOS)</td></tr>
 <tr><td><b>Größe</b></td><td>48,0 MB</td></tr>
-<tr><td><b>Aktualisiert</b></td><td>13.12.2026</td></tr>
-<tr><td><b>MD5</b></td><td><code>03bbfb328b0eb875b3c07d297e25ac4f</code></td></tr>
+<tr><td><b>Aktualisiert</b></td><td>14.12.2026</td></tr>
+<tr><td><b>MD5</b></td><td><code>6ca69f48800a465cf42f196b4d7c0200</code></td></tr>
 </table>
 
 </div>

@@ -22,8 +22,8 @@ Top-down 2D survival game. Scavenge for food, weapons and gear, fight zombies an
 <tr><td><b>Game files</b></td><td>not included · <a href="https://apps.apple.com/us/app/mini-dayz-zombie-survival/id1141343378">apps.apple.com</a></td></tr>
 <tr><td><b>Tested on</b></td><td>Anbernic RG34XX-SP (Knulli), R36S (dArkOS)</td></tr>
 <tr><td><b>Size</b></td><td>48.0 MB</td></tr>
-<tr><td><b>Updated</b></td><td>2026-12-13</td></tr>
-<tr><td><b>MD5</b></td><td><code>03bbfb328b0eb875b3c07d297e25ac4f</code></td></tr>
+<tr><td><b>Updated</b></td><td>2026-12-14</td></tr>
+<tr><td><b>MD5</b></td><td><code>6ca69f48800a465cf42f196b4d7c0200</code></td></tr>
 </table>
 
 </div>
@@ -40,6 +40,7 @@ Top-down 2D survival game. Scavenge for food, weapons and gear, fight zombies an
 <table align="center">
 <tr><th>Button</th><th>Action</th></tr>
 <tr><td>Left Stick / D-Pad</td><td>Move</td></tr>
+<tr><td>Right Stick up / down</td><td>Zoom in / out while walking (Android versions)</td></tr>
 <tr><td>Right Stick / D-Pad</td><td>Cursor (menus, inventory)</td></tr>
 <tr><td>A</td><td>Interact, hold and move to drag items</td></tr>
 <tr><td>B</td><td>Attack</td></tr>
