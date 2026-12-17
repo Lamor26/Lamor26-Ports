@@ -23,7 +23,7 @@ Survival-Spiel in 2D von oben. Suche Essen, Waffen und Ausrüstung, kämpfe gege
 <tr><td><b>Getestet auf</b></td><td>Anbernic RG34XX-SP (Knulli), R36S (dArkOS)</td></tr>
 <tr><td><b>Größe</b></td><td>48,0 MB</td></tr>
 <tr><td><b>Aktualisiert</b></td><td>17.12.2026</td></tr>
-<tr><td><b>MD5</b></td><td><code>ff20329f8f05961fc369504c9dfaa3ff</code></td></tr>
+<tr><td><b>MD5</b></td><td><code>ec40d0f9381b05894a5e0a48927853cf</code></td></tr>
 </table>
 
 </div>
