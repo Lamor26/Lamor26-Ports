@@ -22,8 +22,8 @@ Top-down 2D survival game. Scavenge for food, weapons and gear, fight zombies an
 <tr><td><b>Game files</b></td><td>not included · <a href="https://apps.apple.com/us/app/mini-dayz-zombie-survival/id1141343378">apps.apple.com</a></td></tr>
 <tr><td><b>Tested on</b></td><td>Anbernic RG34XX-SP (Knulli), R36S (dArkOS)</td></tr>
 <tr><td><b>Size</b></td><td>48.0 MB</td></tr>
-<tr><td><b>Updated</b></td><td>2026-12-15</td></tr>
-<tr><td><b>MD5</b></td><td><code>da32635afabfcbf85e05abe2f5599c7b</code></td></tr>
+<tr><td><b>Updated</b></td><td>2026-12-17</td></tr>
+<tr><td><b>MD5</b></td><td><code>ff20329f8f05961fc369504c9dfaa3ff</code></td></tr>
 </table>
 
 </div>
@@ -49,6 +49,9 @@ Top-down 2D survival game. Scavenge for food, weapons and gear, fight zombies an
 <tr><td>L1</td><td>Switch weapon</td></tr>
 <tr><td>R1</td><td>Aim</td></tr>
 <tr><td>R2</td><td>Enter vehicle</td></tr>
+<tr><td>R2 / L1 in a car</td><td>Accelerate / brake, reverse</td></tr>
+<tr><td>Left Stick / D-Pad in a car</td><td>Steer</td></tr>
+<tr><td>A in a car</td><td>Get out</td></tr>
 <tr><td>L2</td><td>Show controls</td></tr>
 <tr><td>Start</td><td>Settings</td></tr>
 <tr><td>Select</td><td>Notebook / map</td></tr>

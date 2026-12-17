@@ -22,8 +22,8 @@ Survival-Spiel in 2D von oben. Suche Essen, Waffen und Ausrüstung, kämpfe gege
 <tr><td><b>Spieldateien</b></td><td>nicht enthalten · <a href="https://apps.apple.com/us/app/mini-dayz-zombie-survival/id1141343378">apps.apple.com</a></td></tr>
 <tr><td><b>Getestet auf</b></td><td>Anbernic RG34XX-SP (Knulli), R36S (dArkOS)</td></tr>
 <tr><td><b>Größe</b></td><td>48,0 MB</td></tr>
-<tr><td><b>Aktualisiert</b></td><td>15.12.2026</td></tr>
-<tr><td><b>MD5</b></td><td><code>da32635afabfcbf85e05abe2f5599c7b</code></td></tr>
+<tr><td><b>Aktualisiert</b></td><td>17.12.2026</td></tr>
+<tr><td><b>MD5</b></td><td><code>ff20329f8f05961fc369504c9dfaa3ff</code></td></tr>
 </table>
 
 </div>
@@ -48,6 +48,9 @@ Survival-Spiel in 2D von oben. Suche Essen, Waffen und Ausrüstung, kämpfe gege
 <tr><td>L1</td><td>Waffe wechseln</td></tr>
 <tr><td>R1</td><td>Zielen</td></tr>
 <tr><td>R2</td><td>In Fahrzeug einsteigen</td></tr>
+<tr><td>R2 / L1 im Auto</td><td>Gas / Bremse, rückwärts</td></tr>
+<tr><td>Linker Stick / D-Pad im Auto</td><td>Lenken</td></tr>
+<tr><td>A im Auto</td><td>Aussteigen</td></tr>
 <tr><td>L2</td><td>Steuerung anzeigen</td></tr>
 <tr><td>Start</td><td>Einstellungen</td></tr>
 <tr><td>Select</td><td>Notizbuch / Karte</td></tr>

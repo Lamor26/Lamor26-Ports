@@ -9,6 +9,9 @@
 | L1 | Waffe wechseln |
 | R1 | Zielen |
 | R2 | In Fahrzeug einsteigen |
+| R2 / L1 im Auto | Gas / Bremse, rückwärts |
+| Linker Stick / D-Pad im Auto | Lenken |
+| A im Auto | Aussteigen |
 | L2 | Steuerung anzeigen |
 | Start | Einstellungen |
 | Select | Notizbuch / Karte |
