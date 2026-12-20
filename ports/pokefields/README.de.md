@@ -27,7 +27,7 @@ Inoffizieller Community-Port von PokeFields, einem kostenlosen Online-MMO zum Sa
 <tr><td><b>Aktualisiert</b></td><td>20.12.2026</td></tr>
 </table>
 
-MD5 <code>0673c3fc41586f1a6503c0975254cb83</code>
+MD5 <code>afa80435436275a7c7aacb47e7db7155</code>
 
 </div>
 
