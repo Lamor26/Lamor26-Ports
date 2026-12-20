@@ -25,7 +25,7 @@ Top-down 2D survival game. Scavenge for food, weapons and gear, fight zombies an
 <tr><td><b>Updated</b></td><td>2026-12-17</td></tr>
 </table>
 
-<sub>MD5 <code>ec40d0f9381b05894a5e0a48927853cf</code></sub>
+MD5 <code>ec40d0f9381b05894a5e0a48927853cf</code>
 
 </div>
 

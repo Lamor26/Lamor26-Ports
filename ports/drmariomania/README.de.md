@@ -24,7 +24,7 @@ Dr. Mario Mania ist ein zu 100 % inoffizielles Fan-Spiel nach der Dr.-Mario-Reih
 <tr><td><b>Aktualisiert</b></td><td>11.12.2026</td></tr>
 </table>
 
-<sub>MD5 <code>dc8fed307212f8a09ee2fbca1cefe00c</code></sub>
+MD5 <code>dc8fed307212f8a09ee2fbca1cefe00c</code>
 
 </div>
 

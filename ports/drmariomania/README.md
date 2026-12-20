@@ -24,7 +24,7 @@ Dr. Mario Mania is a 100% unofficial fan-game based on the Dr. Mario series. Eli
 <tr><td><b>Updated</b></td><td>2026-12-11</td></tr>
 </table>
 
-<sub>MD5 <code>dc8fed307212f8a09ee2fbca1cefe00c</code></sub>
+MD5 <code>dc8fed307212f8a09ee2fbca1cefe00c</code>
 
 </div>
 

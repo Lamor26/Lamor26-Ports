@@ -27,7 +27,7 @@ Unofficial community port of PokeFields, a free online monster-collecting MMO. N
 <tr><td><b>Updated</b></td><td>2026-12-20</td></tr>
 </table>
 
-<sub>MD5 <code>0673c3fc41586f1a6503c0975254cb83</code></sub>
+MD5 <code>0673c3fc41586f1a6503c0975254cb83</code>
 
 </div>
 

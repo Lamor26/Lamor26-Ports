@@ -66,7 +66,7 @@ Version 2.4.3, 2.3.3 (Android), 1.4.0 (iOS) · HTML5 · Testing
 
 Version 58 (Auto-Update) · Android · Testing
 
-<sub>Unofficial community project, not maintained or supported by the PokeFields team.</sub>
+Unofficial community project, not maintained or supported by the PokeFields team.
 
 <b><a href="https://github.com/Lamor26/Lamor26-Ports/releases/download/pokefields/pokefields.zip">Download · 985 KB</a></b> · <a href="ports/pokefields">Details</a>
 

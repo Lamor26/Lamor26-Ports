@@ -413,7 +413,7 @@ def port_seite(slug, status, d, info, rel, dateien, s):
     z += [f"<tr><td><b>{k}</b></td><td>{zelle(v)}</td></tr>" for k, v in fakten]
     z += ["</table>", ""]
     if rel and rel["md5"]:
-        z += [f"<sub>MD5 <code>{rel['md5']}</code></sub>", ""]
+        z += [f"MD5 <code>{rel['md5']}</code>", ""]
     z += ["</div>", ""]
 
     inst = (info.get("installation_de") if de else info.get("installation_en")) or d["installation"]
@@ -472,7 +472,7 @@ def main(upload, texte):
             teile = [x for x in teile if x]
             block += [" · ".join(teile), ""]
             if info.get(f"hinweis_{s}"):
-                block += [f"<sub>{info[f'hinweis_{s}']}</sub>", ""]
+                block += [info[f"hinweis_{s}"], ""]
             holen = knopf(slug, rel, s) if rel else f"<i>{TEXT[s]['kein']}</i>"
             block += [f'{holen} · <a href="{seite}">{TEXT[s]["details"]}</a>', ""]
             zeilen[s].append(block)

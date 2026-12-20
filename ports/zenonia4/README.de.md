@@ -25,7 +25,7 @@ Der vierte Teil von Gamevils Action-RPG-Reihe für Mobilgeräte. Erkunde Städte
 <tr><td><b>Aktualisiert</b></td><td>11.12.2026</td></tr>
 </table>
 
-<sub>MD5 <code>b4db9fdfe71111fcaf76757be98930b1</code></sub>
+MD5 <code>b4db9fdfe71111fcaf76757be98930b1</code>
 
 </div>
 

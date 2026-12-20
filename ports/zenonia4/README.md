@@ -25,7 +25,7 @@ The fourth part of Gamevil's action RPG series for mobile. Explore towns and dun
 <tr><td><b>Updated</b></td><td>2026-12-11</td></tr>
 </table>
 
-<sub>MD5 <code>b4db9fdfe71111fcaf76757be98930b1</code></sub>
+MD5 <code>b4db9fdfe71111fcaf76757be98930b1</code>
 
 </div>
 

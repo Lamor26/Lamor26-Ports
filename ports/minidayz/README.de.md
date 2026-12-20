@@ -25,7 +25,7 @@ Survival-Spiel in 2D von oben. Suche Essen, Waffen und Ausrüstung, kämpfe gege
 <tr><td><b>Aktualisiert</b></td><td>17.12.2026</td></tr>
 </table>
 
-<sub>MD5 <code>ec40d0f9381b05894a5e0a48927853cf</code></sub>
+MD5 <code>ec40d0f9381b05894a5e0a48927853cf</code>
 
 </div>
 
