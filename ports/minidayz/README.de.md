@@ -6,7 +6,7 @@
 
 <img src="screenshot.png" width="640" alt="Mini DayZ">
 
-<a href="https://github.com/Lamor26/Lamor26-Ports/releases/download/minidayz/minidayz.zip"><img src="../../assets/download-minidayz-de.svg" alt="Herunterladen (48,0 MB)"></a>
+<b><a href="https://github.com/Lamor26/Lamor26-Ports/releases/download/minidayz/minidayz.zip">Herunterladen · 48,0 MB</a></b>
 
 </div>
 
@@ -15,20 +15,21 @@ Survival-Spiel in 2D von oben. Suche Essen, Waffen und Ausrüstung, kämpfe gege
 <div align="center">
 
 <table align="center">
-<tr><td><b>Status</b></td><td><img src="../../assets/status-testversion-de.svg" alt="Testversion"></td></tr>
+<tr><td><b>Status</b></td><td>Testversion</td></tr>
 <tr><td><b>Version</b></td><td>2.4.3, 2.3.3 (Android), 1.4.0 (iOS)</td></tr>
 <tr><td><b>Engine</b></td><td>HTML5</td></tr>
 <tr><td><b>Entwickler</b></td><td>Bohemia Interactive</td></tr>
-<tr><td><b>Spieldateien</b></td><td>nicht enthalten · <a href="https://apps.apple.com/us/app/mini-dayz-zombie-survival/id1141343378">apps.apple.com</a></td></tr>
-<tr><td><b>Getestet auf</b></td><td>Anbernic RG34XX-SP (Knulli), R36S (dArkOS)</td></tr>
+<tr><td><b>Spieldateien</b></td><td>nicht enthalten<br><a href="https://apps.apple.com/us/app/mini-dayz-zombie-survival/id1141343378">apps.apple.com</a></td></tr>
+<tr><td><b>Getestet auf</b></td><td>Anbernic RG34XX-SP (Knulli)<br>R36S (dArkOS)</td></tr>
 <tr><td><b>Größe</b></td><td>48,0 MB</td></tr>
 <tr><td><b>Aktualisiert</b></td><td>17.12.2026</td></tr>
-<tr><td><b>MD5</b></td><td><code>ec40d0f9381b05894a5e0a48927853cf</code></td></tr>
 </table>
+
+<sub>MD5 <code>ec40d0f9381b05894a5e0a48927853cf</code></sub>
 
 </div>
 
-## Installation
+<h2 align="center">Installation</h2>
 
 1. Die heruntergeladene Datei ungeöffnet nach `PortMaster/autoinstall/` auf der SD-Karte kopieren und PortMaster starten.
 2. Kopiere deine eigene Mini-DayZ-APK (Android) oder -IPA (iOS) nach `ports/minidayz/install/` (nur eine Datei). Die offizielle Version gibt es kostenlos im App Store: [Mini DAYZ: Zombie Survival](https://apps.apple.com/us/app/mini-dayz-zombie-survival/id1141343378). Die Spieldateien werden beim ersten Start entpackt, das dauert etwa eine Minute.

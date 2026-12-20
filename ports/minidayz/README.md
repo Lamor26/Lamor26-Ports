@@ -6,7 +6,7 @@
 
 <img src="screenshot.png" width="640" alt="Mini DayZ">
 
-<a href="https://github.com/Lamor26/Lamor26-Ports/releases/download/minidayz/minidayz.zip"><img src="../../assets/download-minidayz-en.svg" alt="Download (48.0 MB)"></a>
+<b><a href="https://github.com/Lamor26/Lamor26-Ports/releases/download/minidayz/minidayz.zip">Download · 48.0 MB</a></b>
 
 </div>
 
@@ -15,20 +15,21 @@ Top-down 2D survival game. Scavenge for food, weapons and gear, fight zombies an
 <div align="center">
 
 <table align="center">
-<tr><td><b>Status</b></td><td><img src="../../assets/status-testversion-en.svg" alt="Testing"></td></tr>
+<tr><td><b>Status</b></td><td>Testing</td></tr>
 <tr><td><b>Version</b></td><td>2.4.3, 2.3.3 (Android), 1.4.0 (iOS)</td></tr>
 <tr><td><b>Engine</b></td><td>HTML5</td></tr>
 <tr><td><b>Developer</b></td><td>Bohemia Interactive</td></tr>
-<tr><td><b>Game files</b></td><td>not included · <a href="https://apps.apple.com/us/app/mini-dayz-zombie-survival/id1141343378">apps.apple.com</a></td></tr>
-<tr><td><b>Tested on</b></td><td>Anbernic RG34XX-SP (Knulli), R36S (dArkOS)</td></tr>
+<tr><td><b>Game files</b></td><td>not included<br><a href="https://apps.apple.com/us/app/mini-dayz-zombie-survival/id1141343378">apps.apple.com</a></td></tr>
+<tr><td><b>Tested on</b></td><td>Anbernic RG34XX-SP (Knulli)<br>R36S (dArkOS)</td></tr>
 <tr><td><b>Size</b></td><td>48.0 MB</td></tr>
 <tr><td><b>Updated</b></td><td>2026-12-17</td></tr>
-<tr><td><b>MD5</b></td><td><code>ec40d0f9381b05894a5e0a48927853cf</code></td></tr>
 </table>
+
+<sub>MD5 <code>ec40d0f9381b05894a5e0a48927853cf</code></sub>
 
 </div>
 
-## Installation
+<h2 align="center">Installation</h2>
 
 1. Copy the downloaded file, unopened, into `PortMaster/autoinstall/` on the SD card and start PortMaster.
 2. Copy your own Mini DayZ IPA or APK into ports/minidayz/install/. Official source: Mini DAYZ: Zombie Survival, free in the App Store (iOS, version 1.4.0). The game files are unpacked on the first start.

@@ -6,7 +6,7 @@
 
 <img src="screenshot.png" width="640" alt="Dr. Mario Mania">
 
-<a href="https://github.com/Lamor26/Lamor26-Ports/releases/download/drmariomania/drmariomania.zip"><img src="../../assets/download-drmariomania-de.svg" alt="Herunterladen (377,6 MB)"></a>
+<b><a href="https://github.com/Lamor26/Lamor26-Ports/releases/download/drmariomania/drmariomania.zip">Herunterladen · 377,6 MB</a></b>
 
 </div>
 
@@ -15,19 +15,20 @@ Dr. Mario Mania ist ein zu 100 % inoffizielles Fan-Spiel nach der Dr.-Mario-Reih
 <div align="center">
 
 <table align="center">
-<tr><td><b>Status</b></td><td><img src="../../assets/status-fertig-de.svg" alt="Fertig"></td></tr>
+<tr><td><b>Status</b></td><td>Fertig</td></tr>
 <tr><td><b>Version</b></td><td>1.4.1</td></tr>
 <tr><td><b>Engine</b></td><td>Godot 4.3 (C#)</td></tr>
 <tr><td><b>Entwickler</b></td><td>Toadfan</td></tr>
 <tr><td><b>Spieldateien</b></td><td>enthalten</td></tr>
 <tr><td><b>Größe</b></td><td>377,6 MB</td></tr>
 <tr><td><b>Aktualisiert</b></td><td>11.12.2026</td></tr>
-<tr><td><b>MD5</b></td><td><code>dc8fed307212f8a09ee2fbca1cefe00c</code></td></tr>
 </table>
+
+<sub>MD5 <code>dc8fed307212f8a09ee2fbca1cefe00c</code></sub>
 
 </div>
 
-## Installation
+<h2 align="center">Installation</h2>
 
 1. Die heruntergeladene Datei ungeöffnet nach `PortMaster/autoinstall/` auf der SD-Karte kopieren und PortMaster starten.
 2. Sofort spielbar, keine weiteren Dateien nötig.

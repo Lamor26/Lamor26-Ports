@@ -15,16 +15,16 @@ The fifth part of Gamevil's action RPG series for mobile. Pick one of four class
 <div align="center">
 
 <table align="center">
-<tr><td><b>Status</b></td><td><img src="../../assets/status-in-arbeit-en.svg" alt="In progress"></td></tr>
+<tr><td><b>Status</b></td><td>In progress</td></tr>
 <tr><td><b>Version</b></td><td>1.3.0</td></tr>
 <tr><td><b>Engine</b></td><td>Android</td></tr>
 <tr><td><b>Developer</b></td><td>Gamevil</td></tr>
-<tr><td><b>Game files</b></td><td>not included · <a href="https://play.google.com/store/apps/details?id=com.gamevil.zenonia5.global">play.google.com</a></td></tr>
+<tr><td><b>Game files</b></td><td>not included<br><a href="https://play.google.com/store/apps/details?id=com.gamevil.zenonia5.global">play.google.com</a></td></tr>
 </table>
 
 </div>
 
-## Installation
+<h2 align="center">Installation</h2>
 
 The port is still in progress.
 

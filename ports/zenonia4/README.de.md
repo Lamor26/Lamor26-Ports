@@ -6,7 +6,7 @@
 
 <img src="screenshot.jpg" width="640" alt="Zenonia 4">
 
-<a href="https://github.com/Lamor26/Lamor26-Ports/releases/download/zenonia4/zenonia4.zip"><img src="../../assets/download-zenonia4-de.svg" alt="Herunterladen (1,1 MB)"></a>
+<b><a href="https://github.com/Lamor26/Lamor26-Ports/releases/download/zenonia4/zenonia4.zip">Herunterladen · 1,1 MB</a></b>
 
 </div>
 
@@ -15,20 +15,21 @@ Der vierte Teil von Gamevils Action-RPG-Reihe für Mobilgeräte. Erkunde Städte
 <div align="center">
 
 <table align="center">
-<tr><td><b>Status</b></td><td><img src="../../assets/status-fertig-de.svg" alt="Fertig"></td></tr>
+<tr><td><b>Status</b></td><td>Fertig</td></tr>
 <tr><td><b>Version</b></td><td>1.2.6</td></tr>
 <tr><td><b>Engine</b></td><td>Android</td></tr>
 <tr><td><b>Entwickler</b></td><td>Gamevil</td></tr>
-<tr><td><b>Spieldateien</b></td><td>nicht enthalten · <a href="https://play.google.com/store/apps/details?id=com.gamevil.zenonia4.global">play.google.com</a></td></tr>
-<tr><td><b>Getestet auf</b></td><td>Anbernic RG34XX-SP (Knulli), R36S (dArkOS)</td></tr>
+<tr><td><b>Spieldateien</b></td><td>nicht enthalten<br><a href="https://play.google.com/store/apps/details?id=com.gamevil.zenonia4.global">play.google.com</a></td></tr>
+<tr><td><b>Getestet auf</b></td><td>Anbernic RG34XX-SP (Knulli)<br>R36S (dArkOS)</td></tr>
 <tr><td><b>Größe</b></td><td>1,1 MB</td></tr>
 <tr><td><b>Aktualisiert</b></td><td>11.12.2026</td></tr>
-<tr><td><b>MD5</b></td><td><code>b4db9fdfe71111fcaf76757be98930b1</code></td></tr>
 </table>
+
+<sub>MD5 <code>b4db9fdfe71111fcaf76757be98930b1</code></sub>
 
 </div>
 
-## Installation
+<h2 align="center">Installation</h2>
 
 1. Die heruntergeladene Datei ungeöffnet nach `PortMaster/autoinstall/` auf der SD-Karte kopieren und PortMaster starten.
 2. Installiere Zenonia 4 (Version 1.2.6, Paket com.gamevil.zenonia4.global, kostenlos) aus Google Play auf einem Android-Gerät. Kopiere die APK auf den PC, zum Beispiel mit `adb shell pm path com.gamevil.zenonia4.global` und `adb pull` auf den ausgegebenen Pfad, und lege sie nach `ports/zenonia4/gamedata/` (jeder Dateiname mit .apk geht).

@@ -6,7 +6,7 @@
 
 <img src="screenshot.jpg" width="640" alt="Zenonia 4">
 
-<a href="https://github.com/Lamor26/Lamor26-Ports/releases/download/zenonia4/zenonia4.zip"><img src="../../assets/download-zenonia4-en.svg" alt="Download (1.1 MB)"></a>
+<b><a href="https://github.com/Lamor26/Lamor26-Ports/releases/download/zenonia4/zenonia4.zip">Download · 1.1 MB</a></b>
 
 </div>
 
@@ -15,20 +15,21 @@ The fourth part of Gamevil's action RPG series for mobile. Explore towns and dun
 <div align="center">
 
 <table align="center">
-<tr><td><b>Status</b></td><td><img src="../../assets/status-fertig-en.svg" alt="Ready"></td></tr>
+<tr><td><b>Status</b></td><td>Ready</td></tr>
 <tr><td><b>Version</b></td><td>1.2.6</td></tr>
 <tr><td><b>Engine</b></td><td>Android</td></tr>
 <tr><td><b>Developer</b></td><td>Gamevil</td></tr>
-<tr><td><b>Game files</b></td><td>not included · <a href="https://play.google.com/store/apps/details?id=com.gamevil.zenonia4.global">play.google.com</a></td></tr>
-<tr><td><b>Tested on</b></td><td>Anbernic RG34XX-SP (Knulli), R36S (dArkOS)</td></tr>
+<tr><td><b>Game files</b></td><td>not included<br><a href="https://play.google.com/store/apps/details?id=com.gamevil.zenonia4.global">play.google.com</a></td></tr>
+<tr><td><b>Tested on</b></td><td>Anbernic RG34XX-SP (Knulli)<br>R36S (dArkOS)</td></tr>
 <tr><td><b>Size</b></td><td>1.1 MB</td></tr>
 <tr><td><b>Updated</b></td><td>2026-12-11</td></tr>
-<tr><td><b>MD5</b></td><td><code>b4db9fdfe71111fcaf76757be98930b1</code></td></tr>
 </table>
+
+<sub>MD5 <code>b4db9fdfe71111fcaf76757be98930b1</code></sub>
 
 </div>
 
-## Installation
+<h2 align="center">Installation</h2>
 
 1. Copy the downloaded file, unopened, into `PortMaster/autoinstall/` on the SD card and start PortMaster.
 2. Install Zenonia 4 (version 1.2.6, package com.gamevil.zenonia4.global) from Google Play on an Android device. Copy its APK to your computer, for example with 'adb shell pm path com.gamevil.zenonia4.global' and 'adb pull' on the path it prints, and put it into ports/zenonia4/gamedata/ (any file name ending in .apk).

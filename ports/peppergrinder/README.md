@@ -15,16 +15,16 @@ Pepper Grinder is a side-scrolling action platformer. Pepper drills through sand
 <div align="center">
 
 <table align="center">
-<tr><td><b>Status</b></td><td><img src="../../assets/status-in-arbeit-en.svg" alt="In progress"></td></tr>
+<tr><td><b>Status</b></td><td>In progress</td></tr>
 <tr><td><b>Version</b></td><td>392</td></tr>
 <tr><td><b>Engine</b></td><td>box64</td></tr>
 <tr><td><b>Developer</b></td><td>Ahr Ech</td></tr>
-<tr><td><b>Game files</b></td><td>not included · <a href="https://www.gog.com/en/game/pepper_grinder">www.gog.com</a></td></tr>
+<tr><td><b>Game files</b></td><td>not included<br><a href="https://www.gog.com/en/game/pepper_grinder">www.gog.com</a></td></tr>
 </table>
 
 </div>
 
-## Installation
+<h2 align="center">Installation</h2>
 
 Buy the game on GOG and copy the Linux installer (.sh, version 392) to ports/peppergrinder/gamedata/. The first start unpacks and patches it.
 

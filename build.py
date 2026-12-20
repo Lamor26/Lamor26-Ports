@@ -25,7 +25,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).parent
 GITHUB_REPO = "Lamor26/Lamor26-Ports"
-BILD_BREITE = 160   # Breite der Vorschaubilder in der Übersicht
+BILD_BREITE = 320   # Breite der Vorschaubilder in der Übersicht
 
 # Status: Text (en, de) und Farbe (grün = fertig, orange = in Arbeit)
 STATUS = {
@@ -39,10 +39,9 @@ TEXT = {
     "en": {
         "andere": "**English** · [Deutsch](README.de.md)",
         "intro": "My PortMaster ports for Linux handhelds.",
-        "kopf": "| | Game | Version | Engine | Status | Get it |",
-        "laden": "Download", "kein": "not yet",
+        "laden": "Download", "kein": "Download not yet available", "details": "Details",
         "install_titel": "How to install",
-        "install": ["Download the port with the button on its row.",
+        "install": ["Download the port with the link below its picture.",
                     "Copy the file, unopened, into `PortMaster/autoinstall/` on the SD card and start PortMaster.",
                     "Add the game files as the port's page describes."],
         "rechte": "Game files are not included unless a port's page says so. Games and trademarks belong to their owners.",
@@ -58,10 +57,9 @@ TEXT = {
     "de": {
         "andere": "[English](README.md) · **Deutsch**",
         "intro": "Meine PortMaster-Ports für Linux-Handhelds.",
-        "kopf": "| | Spiel | Version | Engine | Status | Holen |",
-        "laden": "Herunterladen", "kein": "noch nicht",
+        "laden": "Herunterladen", "kein": "Noch kein Download", "details": "Details",
         "install_titel": "So installierst du einen Port",
-        "install": ["Lade den Port mit dem Knopf in seiner Zeile herunter.",
+        "install": ["Lade den Port mit dem Link unter seinem Bild herunter.",
                     "Kopiere die Datei ungeöffnet nach `PortMaster/autoinstall/` auf der SD-Karte und starte PortMaster.",
                     "Füge die Spieldateien hinzu, wie es auf der Seite des Ports steht."],
         "rechte": "Spieldateien sind nicht enthalten, außer es steht auf der Seite des Ports. "
@@ -105,43 +103,15 @@ def release_url(slug):
     return f"https://github.com/{GITHUB_REPO}/releases/download/{slug}/{slug}.zip"
 
 
-# Knöpfe als eigene SVG-Dateien in assets/: dünne Umrandung, Schrift in der Statusfarbe, kaum Füllung.
-# Sieht im hellen und im dunklen GitHub gleich ruhig aus. Die Textbreite wird mit textLength festgelegt.
-DOWNLOAD_FARBE = "#3f9a5c"
+# Status und Download als schlichter Text: GitHub verkleinert Bilder in Tabellen am Handy bis zur Unlesbarkeit.
+
+def status_text(status, sprache):
+    en, de, _ = STATUS[status]
+    return en if sprache == "en" else de
 
 
-def svg_knopf(name, text, farbe, pfeil=False, hoehe=24, schrift=12):
-    breite_text = round(len(text) * schrift * 0.56)
-    links = 26 if pfeil else 12
-    breite = links + breite_text + 12
-    mitte = hoehe / 2
-    teile = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{breite}" height="{hoehe}" viewBox="0 0 {breite} {hoehe}">',
-             f'<rect x="0.75" y="0.75" width="{breite - 1.5}" height="{hoehe - 1.5}" rx="{mitte - 0.75}" '
-             f'fill="{farbe}" fill-opacity="0.08" stroke="{farbe}" stroke-width="1.5"/>']
-    if pfeil:
-        teile.append(f'<path d="M14 {mitte - 5}v8m-3.5-3.5 3.5 3.5 3.5-3.5M9.5 {mitte + 5.5}h9" fill="none" '
-                     f'stroke="{farbe}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>')
-    teile.append(f'<text x="{links}" y="{mitte + schrift * 0.36:.1f}" textLength="{breite_text}" '
-                 f'lengthAdjust="spacingAndGlyphs" fill="{farbe}" font-size="{schrift}" font-weight="600" '
-                 f'font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">{html.escape(text)}</text></svg>')
-    pfad = ROOT / "assets" / f"{name}.svg"
-    pfad.parent.mkdir(exist_ok=True)
-    pfad.write_text("".join(teile) + "\n", encoding="utf-8")
-    return f"assets/{name}.svg"
-
-
-def status_badge(status, sprache, tiefe=""):
-    en, de, farbe = STATUS[status]
-    t = en if sprache == "en" else de
-    src = svg_knopf(f"status-{status.replace(' ', '-')}-{sprache}", t, farbe)
-    return f'<img src="{tiefe}{src}" alt="{html.escape(t)}">'
-
-
-def knopf(slug, rel, sprache, tiefe=""):
-    t = TEXT[sprache]["laden"]
-    g = groesse(rel["groesse"], sprache)
-    src = svg_knopf(f"download-{slug}-{sprache}", f"{t} · {g}", DOWNLOAD_FARBE, pfeil=True, hoehe=28, schrift=13)
-    return f'<a href="{release_url(slug)}"><img src="{tiefe}{src}" alt="{t} ({g})"></a>'
+def knopf(slug, rel, sprache):
+    return f'<b><a href="{release_url(slug)}">{TEXT[sprache]["laden"]} · {groesse(rel["groesse"], sprache)}</a></b>'
 
 
 # ---------- Eingaben lesen ----------
@@ -411,13 +381,13 @@ def port_seite(slug, status, d, info, rel, dateien, s):
     z = ['<div align="center">', "", f"# {titel}", "", t["andere"], ""]
     if bild:
         z += [f'<img src="{bild}" width="640" alt="{html.escape(titel)}">', ""]
-    z += [knopf(slug, rel, s, "../../") if rel else f"<i>{t['noch_kein'] if status == 'in arbeit' else t['nicht_hier']}</i>", "", "</div>", ""]
+    z += [knopf(slug, rel, s) if rel else f"<i>{t['noch_kein'] if status == 'in arbeit' else t['nicht_hier']}</i>", "", "</div>", ""]
 
     beschreibung = (info.get("beschreibung_de") if de else info.get("beschreibung_en")) or d["beschreibung"]
     if beschreibung:
         z += [beschreibung, ""]
 
-    fakten = [(t["status"], status_badge(status, s, "../../"))]
+    fakten = [(t["status"], status_text(status, s))]
     if info.get("version"):
         fakten.append((t["version"], info["version"]))
     fakten.append((t["engine"], d["engine"]))
@@ -427,9 +397,9 @@ def port_seite(slug, status, d, info, rel, dateien, s):
         fakten.append((t["spieldateien"], t["enthalten"]))
     elif d["rtr"] is False:
         quelle = f" · [{urllib.parse.urlparse(d['spiel_url']).netloc}]({d['spiel_url']})" if d["spiel_url"] else ""
-        fakten.append((t["spieldateien"], t["nicht"] + quelle))
+        fakten.append((t["spieldateien"], t["nicht"] + quelle.replace(" · ", "<br>")))
     if info.get("geraete"):
-        fakten.append((t["getestet_auf"], ", ".join(komma_liste(info["geraete"]))))
+        fakten.append((t["getestet_auf"], "<br>".join(komma_liste(info["geraete"]))))
     if info.get("portmaster"):
         fakten.append(("PortMaster", info["portmaster"]))
     if rel:
@@ -437,15 +407,16 @@ def port_seite(slug, status, d, info, rel, dateien, s):
         if rel["datum"]:
             j, m, tag = rel["datum"].split("-")
             fakten.append((t["stand"], f"{tag}.{m}.{j}" if de else rel["datum"]))
-        if rel["md5"]:
-            fakten.append(("MD5", f"`{rel['md5']}`"))
     z += ['<div align="center">', "", '<table align="center">']
     z += [f"<tr><td><b>{k}</b></td><td>{zelle(v)}</td></tr>" for k, v in fakten]
-    z += ["</table>", "", "</div>", ""]
+    z += ["</table>", ""]
+    if rel and rel["md5"]:
+        z += [f"<sub>MD5 <code>{rel['md5']}</code></sub>", ""]
+    z += ["</div>", ""]
 
     inst = (info.get("installation_de") if de else info.get("installation_en")) or d["installation"]
     if rel or inst:
-        z += [f"## {t['installation']}", ""]
+        z += [f'<h2 align="center">{t["installation"]}</h2>', ""]
         z += [f"1. {t['schritt1']}"] + ([f"2. {inst}"] if inst else []) if rel else [inst]
         z += [""]
     st = (info.get("steuerung_de") if de else None) or d["steuerung"]
@@ -456,7 +427,7 @@ def port_seite(slug, status, d, info, rel, dateien, s):
         z += [f'<h2 align="center">{tests[0][3:]}</h2>', ""] + zentriert(tests[2:])
     aend = info.get("aenderungen_de" if de else "aenderungen_en") or info.get("aenderungen")
     if aend:
-        z += [f"## {t['aenderungen']}", ""] + [f"- {x.strip()}" for x in aend.split(";") if x.strip()] + [""]
+        z += [f'<h2 align="center">{t["aenderungen"]}</h2>', ""] + [f"- {x.strip()}" for x in aend.split(";") if x.strip()] + [""]
     z += [f"[← {t['zurueck']}](../../{DATEI[s]})", ""]
     (ROOT / "ports" / slug / DATEI[s]).write_text("\n".join(z), encoding="utf-8")
 
@@ -484,24 +455,32 @@ def main(upload, texte):
         if rel and texte and not hochgeladen:
             schreibe_release_text(slug, d, info, rel)
         dateien = schreibe_bilder(slug, d["bilder"])
-        vorschau = dateien.get("cover") or dateien.get("screenshot")
+        # überall dieselbe Bildart (Screenshot vom Gerät), damit die Übersicht einheitlich aussieht
+        vorschau = dateien.get("screenshot") or dateien.get("cover")
         for s in ("en", "de"):
             port_seite(slug, status, d, info, rel, dateien, s)
             seite = f"ports/{slug}" if s == "en" else f"ports/{slug}/README.de.md"
-            # das Bild verlinkt auf die Port-Seite (sonst öffnet GitHub beim Klick nur die Bilddatei)
-            bild = (f'<a href="{seite}"><img src="ports/{slug}/{vorschau}" width="{BILD_BREITE}" '
-                    f'alt="{html.escape(d["titel"])}"></a>') if vorschau else ""
-            holen = knopf(slug, rel, s) if rel else (TEXT[s]["kein"] if status == "in arbeit" else "–")
-            zeilen[s].append((len(zeilen[s]), d["titel"].lower(),
-                              f"| {bild} | **[{d['titel']}]({seite})** | {info.get('version', '–')} | {d['engine']} "
-                              f"| {status_badge(status, s)} | {holen} |"))
+            block = [f"### [{d['titel']}]({seite})", ""]
+            if vorschau:
+                # das Bild verlinkt auf die Port-Seite (sonst öffnet GitHub beim Klick nur die Bilddatei)
+                block += [f'<a href="{seite}"><img src="ports/{slug}/{vorschau}" width="{BILD_BREITE}" '
+                          f'alt="{html.escape(d["titel"])}"></a>', ""]
+            teile = [f"Version {info['version']}" if info.get("version") else "", d["engine"], status_text(status, s)]
+            teile = [x for x in teile if x]
+            block += [" · ".join(teile), ""]
+            holen = knopf(slug, rel, s) if rel else f"<i>{TEXT[s]['kein']}</i>"
+            block += [f'{holen} · <a href="{seite}">{TEXT[s]["details"]}</a>', ""]
+            zeilen[s].append(block)
         print(f"OK: {d['titel']} ({d['engine']}, {STATUS[status][1]}, Release: {'ja' if rel else 'nein'})")
 
     for s in ("en", "de"):
         t = TEXT[s]
-        r = ["# Lamor26-Ports", "", t["andere"], "", t["intro"], ""]
-        r += [t["kopf"], "|:---:|:---:|:---:|:---:|:---:|:---:|"] + [z[2] for z in sorted(zeilen[s])] + [""]
-        r += [f"## {t['install_titel']}", ""] + [f"{i}. {x}" for i, x in enumerate(t["install"], 1)] + [""]
+        r = ['<div align="center">', "", "# Lamor26-Ports", "", t["andere"], "", t["intro"], "", "</div>", ""]
+        r += ['<div align="center">', ""]
+        for block in zeilen[s]:
+            r += block + ["<br>", ""]
+        r += ["</div>", ""]
+        r += [f'<h2 align="center">{t["install_titel"]}</h2>', ""] + [f"{i}. {x}" for i, x in enumerate(t["install"], 1)] + [""]
         r += [t["rechte"], ""]
         (ROOT / DATEI[s]).write_text("\n".join(r), encoding="utf-8")
     print("README.md und README.de.md erzeugt.")
