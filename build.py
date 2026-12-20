@@ -383,6 +383,8 @@ def port_seite(slug, status, d, info, rel, dateien, s):
         z += [f'<img src="{bild}" width="640" alt="{html.escape(titel)}">', ""]
     z += [knopf(slug, rel, s) if rel else f"<i>{t['noch_kein'] if status == 'in arbeit' else t['nicht_hier']}</i>", "", "</div>", ""]
 
+    if info.get(f"hinweis_{s}"):
+        z += [f"> **{info[f'hinweis_{s}']}**", ""]
     beschreibung = (info.get("beschreibung_de") if de else info.get("beschreibung_en")) or d["beschreibung"]
     if beschreibung:
         z += [beschreibung, ""]
@@ -445,6 +447,7 @@ def main(upload, texte):
         d["engine"] = info.get("engine") or d["engine"]
         d["titel"] = info.get("titel") or d["titel"]
         d["entwickler"] = info.get("entwickler") or d["entwickler"]
+        d["spiel_url"] = info.get("spiel_url") or d["spiel_url"]
         mit_download = info.get("download", "ja").lower() not in ("nein", "no")
         hochgeladen = mit_download and ("alle" in upload or slug in upload)
         if hochgeladen:
@@ -468,6 +471,8 @@ def main(upload, texte):
             teile = [f"Version {info['version']}" if info.get("version") else "", d["engine"], status_text(status, s)]
             teile = [x for x in teile if x]
             block += [" · ".join(teile), ""]
+            if info.get(f"hinweis_{s}"):
+                block += [f"<sub>{info[f'hinweis_{s}']}</sub>", ""]
             holen = knopf(slug, rel, s) if rel else f"<i>{TEXT[s]['kein']}</i>"
             block += [f'{holen} · <a href="{seite}">{TEXT[s]["details"]}</a>', ""]
             zeilen[s].append(block)

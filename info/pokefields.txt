@@ -1,0 +1,9 @@
+version: 58 (Auto-Update)
+engine: Android
+geraete: Anbernic RG34XX-SP (Knulli), R36S (dArkOS)
+aufloesung: 640x480, 720x480
+hinweis_en: Unofficial community project, not maintained or supported by the PokeFields team.
+hinweis_de: Inoffizielles Community-Projekt, nicht vom PokeFields-Team betreut oder unterstützt.
+beschreibung_de: Inoffizieller Community-Port von PokeFields, einem kostenlosen Online-MMO zum Sammeln von Monstern. Wird nicht vom PokeFields-Team betreut oder unterstützt. Startet die offizielle Android-arm64-Fassung nativ mit apkloader, mit Gamepad-Menüs, Mausmodus und Bildschirmtastatur für Login und Chat.
+installation_de: Erstelle eigene Abbilder deiner Module von FireRed, Emerald, HeartGold oder SoulSilver, Black oder White und Platinum und kopiere sie nach `ports/pokefields/roms/` (beliebige Dateinamen). Das Spiel selbst wird beim ersten Start vom offiziellen PokeFields-Server geladen und aktuell gehalten. Braucht WLAN und ein PokeFields-Konto.
+spiel_url: https://pokefields.com

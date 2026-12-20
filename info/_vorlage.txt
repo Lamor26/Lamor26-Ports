@@ -23,6 +23,13 @@
 # Link zur PortMaster-Seite (leer lassen, wenn der Port dort noch nicht gelistet ist)
 # portmaster: https://portmaster.games/
 
+# Hinweis unter dem Port in der Übersicht und oben auf der Seite (z. B. inoffizieller Port)
+# hinweis_en: Unofficial community project.
+# hinweis_de: Inoffizielles Community-Projekt.
+
+# Offizielle Seite des Spiels, falls port.json keinen Store-Link hat
+# spiel_url: https://example.com
+
 # Getestete Geräte, mit der Firmware in Klammern
 # geraete: Anbernic RG35XX H (muOS), R36S (dArkOS)
 

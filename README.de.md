@@ -60,6 +60,18 @@ Version 2.4.3, 2.3.3 (Android), 1.4.0 (iOS) · HTML5 · Testversion
 
 <br>
 
+### [PokeFields](ports/pokefields/README.de.md)
+
+<a href="ports/pokefields/README.de.md"><img src="ports/pokefields/screenshot.png" width="320" alt="PokeFields"></a>
+
+Version 58 (Auto-Update) · Android · Testversion
+
+<sub>Inoffizielles Community-Projekt, nicht vom PokeFields-Team betreut oder unterstützt.</sub>
+
+<b><a href="https://github.com/Lamor26/Lamor26-Ports/releases/download/pokefields/pokefields.zip">Herunterladen · 985 KB</a></b> · <a href="ports/pokefields/README.de.md">Details</a>
+
+<br>
+
 </div>
 
 <h2 align="center">So installierst du einen Port</h2>
