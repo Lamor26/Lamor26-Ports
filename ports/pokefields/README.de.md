@@ -6,7 +6,7 @@
 
 <img src="screenshot.png" width="640" alt="PokeFields">
 
-<b><a href="https://github.com/Lamor26/Lamor26-Ports/releases/download/pokefields/pokefields.zip">Herunterladen · 987 KB</a></b>
+<b><a href="https://github.com/Lamor26/Lamor26-Ports/releases/download/pokefields/pokefields.zip">Herunterladen · 1,2 MB</a></b>
 
 </div>
 
@@ -23,11 +23,11 @@ Inoffizieller Community-Port von PokeFields, einem kostenlosen Online-MMO zum Sa
 <tr><td><b>Entwickler</b></td><td>PokeFields</td></tr>
 <tr><td><b>Spieldateien</b></td><td>nicht enthalten<br><a href="https://pokefields.com">pokefields.com</a></td></tr>
 <tr><td><b>Getestet auf</b></td><td>Anbernic RG34XX-SP (Knulli)<br>R36S (dArkOS)</td></tr>
-<tr><td><b>Größe</b></td><td>987 KB</td></tr>
+<tr><td><b>Größe</b></td><td>1,2 MB</td></tr>
 <tr><td><b>Aktualisiert</b></td><td>20.12.2026</td></tr>
 </table>
 
-MD5 <code>64fe41144d2dfe63b18c9b91fdff1e0c</code>
+MD5 <code>2f63a89b53661ee938b1e78102d54386</code>
 
 </div>
 

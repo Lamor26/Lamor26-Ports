@@ -68,7 +68,7 @@ Version 58 (Auto-Update) · Android · Testing
 
 Unofficial community project, not maintained or supported by the PokeFields team.
 
-<b><a href="https://github.com/Lamor26/Lamor26-Ports/releases/download/pokefields/pokefields.zip">Download · 987 KB</a></b> · <a href="ports/pokefields">Details</a>
+<b><a href="https://github.com/Lamor26/Lamor26-Ports/releases/download/pokefields/pokefields.zip">Download · 1.2 MB</a></b> · <a href="ports/pokefields">Details</a>
 
 <br>
 
