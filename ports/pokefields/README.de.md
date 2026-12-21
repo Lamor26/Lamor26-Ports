@@ -6,7 +6,7 @@
 
 <img src="screenshot.png" width="640" alt="PokeFields">
 
-<b><a href="https://github.com/Lamor26/Lamor26-Ports/releases/download/pokefields/pokefields.zip">Herunterladen · 1,2 MB</a></b>
+<b><a href="https://github.com/Lamor26/Lamor26-Ports/releases/download/pokefields/pokefields.zip">Herunterladen · 1,6 MB</a></b>
 
 </div>
 
@@ -23,11 +23,11 @@ Inoffizieller Community-Port von PokeFields, einem kostenlosen Online-MMO zum Sa
 <tr><td><b>Entwickler</b></td><td>PokeFields</td></tr>
 <tr><td><b>Spieldateien</b></td><td>nicht enthalten<br><a href="https://pokefields.com">pokefields.com</a></td></tr>
 <tr><td><b>Getestet auf</b></td><td>Anbernic RG34XX-SP (Knulli)<br>R36S (dArkOS)</td></tr>
-<tr><td><b>Größe</b></td><td>1,2 MB</td></tr>
-<tr><td><b>Aktualisiert</b></td><td>20.12.2026</td></tr>
+<tr><td><b>Größe</b></td><td>1,6 MB</td></tr>
+<tr><td><b>Aktualisiert</b></td><td>21.12.2026</td></tr>
 </table>
 
-MD5 <code>2f63a89b53661ee938b1e78102d54386</code>
+MD5 <code>1ecf1c63fc90c351f98ad8dec70e030b</code>
 
 </div>
 
@@ -45,10 +45,15 @@ MD5 <code>2f63a89b53661ee938b1e78102d54386</code>
 <table align="center">
 <tr><th>Taste</th><th>Aktion</th></tr>
 <tr><td>Linker Stick</td><td>Laufen (wie das D-Pad)</td></tr>
+<tr><td>L1</td><td>Rennen an/aus (wie L3, für Handhelds ohne Sticks)</td></tr>
 <tr><td>A</td><td>Bestätigen in Menüs</td></tr>
 <tr><td>B</td><td>Offenes Menü oder Fenster schließen</td></tr>
-<tr><td>R3</td><td>Maus an/aus (linker Stick bewegt, A/B Links-/Rechtsklick, rechter Stick scrollt)</td></tr>
-<tr><td>L2</td><td>Bildschirmtastatur (öffnet sich bei Textfeldern von selbst)</td></tr>
+<tr><td>X / Y / Select</td><td>Tasche / Pokémon / Karte</td></tr>
+<tr><td>R1</td><td>Pokédex</td></tr>
+<tr><td>R2</td><td>Schnellleiste: links/rechts wählt ein Feld, A benutzt es, L1/R1 nächste Seite, B oder R2 schließt</td></tr>
+<tr><td>L2</td><td>Steuerungsbild (L2 oder B schließt); auf einem Textfeld die Bildschirmtastatur</td></tr>
+<tr><td>R3 oder Menü/Fn</td><td>Maus an/aus (linker Stick oder Steuerkreuz bewegt, A/B Links-/Rechtsklick, rechter Stick oder L1/R1 scrollt)</td></tr>
+<tr><td>A auf einem Textfeld</td><td>Bildschirmtastatur (öffnet sich bei Textfeldern auch von selbst)</td></tr>
 <tr><td>Start + Select</td><td>Beenden</td></tr>
 </table>
 

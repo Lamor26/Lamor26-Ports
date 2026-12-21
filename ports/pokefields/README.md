@@ -6,7 +6,7 @@
 
 <img src="screenshot.png" width="640" alt="PokeFields">
 
-<b><a href="https://github.com/Lamor26/Lamor26-Ports/releases/download/pokefields/pokefields.zip">Download · 1.2 MB</a></b>
+<b><a href="https://github.com/Lamor26/Lamor26-Ports/releases/download/pokefields/pokefields.zip">Download · 1.6 MB</a></b>
 
 </div>
 
@@ -23,11 +23,11 @@ Unofficial community port of PokeFields, a free online monster-collecting MMO. N
 <tr><td><b>Developer</b></td><td>PokeFields</td></tr>
 <tr><td><b>Game files</b></td><td>not included<br><a href="https://pokefields.com">pokefields.com</a></td></tr>
 <tr><td><b>Tested on</b></td><td>Anbernic RG34XX-SP (Knulli)<br>R36S (dArkOS)</td></tr>
-<tr><td><b>Size</b></td><td>1.2 MB</td></tr>
-<tr><td><b>Updated</b></td><td>2026-12-20</td></tr>
+<tr><td><b>Size</b></td><td>1.6 MB</td></tr>
+<tr><td><b>Updated</b></td><td>2026-12-21</td></tr>
 </table>
 
-MD5 <code>2f63a89b53661ee938b1e78102d54386</code>
+MD5 <code>1ecf1c63fc90c351f98ad8dec70e030b</code>
 
 </div>
 
@@ -45,10 +45,15 @@ MD5 <code>2f63a89b53661ee938b1e78102d54386</code>
 <table align="center">
 <tr><th>Button</th><th>Action</th></tr>
 <tr><td>Left stick</td><td>Walk (same as the D-pad)</td></tr>
+<tr><td>L1</td><td>Run on/off (same as L3, for handhelds without sticks)</td></tr>
 <tr><td>A</td><td>Confirm in menus</td></tr>
 <tr><td>B</td><td>Close the open menu or window</td></tr>
-<tr><td>R3</td><td>Mouse on/off (left stick moves, A/B left/right click, right stick scrolls)</td></tr>
-<tr><td>L2</td><td>On-screen keyboard (opens by itself on text fields)</td></tr>
+<tr><td>X / Y / Select</td><td>Bag / Pokémon / Map</td></tr>
+<tr><td>R1</td><td>Pokédex</td></tr>
+<tr><td>R2</td><td>Hotbar: left/right picks a slot, A uses it, L1/R1 next page, B or R2 closes</td></tr>
+<tr><td>L2</td><td>Controls picture (L2 or B closes it); on a text field the on-screen keyboard</td></tr>
+<tr><td>R3 or Menu/Fn</td><td>Mouse on/off (left stick or D-pad moves, A/B left/right click, right stick or L1/R1 scroll)</td></tr>
+<tr><td>A on a text field</td><td>On-screen keyboard (also opens by itself on text fields)</td></tr>
 <tr><td>Start + Select</td><td>Quit</td></tr>
 </table>
 

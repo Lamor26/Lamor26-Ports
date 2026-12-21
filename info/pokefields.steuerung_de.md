@@ -3,10 +3,15 @@ Die Gamepad-Steuerung des Spiels, dazu:
 | Taste | Aktion |
 |--|--|
 | Linker Stick | Laufen (wie das D-Pad) |
+| L1 | Rennen an/aus (wie L3, für Handhelds ohne Sticks) |
 | A | Bestätigen in Menüs |
 | B | Offenes Menü oder Fenster schließen |
-| R3 | Maus an/aus (linker Stick bewegt, A/B Links-/Rechtsklick, rechter Stick scrollt) |
-| L2 | Bildschirmtastatur (öffnet sich bei Textfeldern von selbst) |
+| X / Y / Select | Tasche / Pokémon / Karte |
+| R1 | Pokédex |
+| R2 | Schnellleiste: links/rechts wählt ein Feld, A benutzt es, L1/R1 nächste Seite, B oder R2 schließt |
+| L2 | Steuerungsbild (L2 oder B schließt); auf einem Textfeld die Bildschirmtastatur |
+| R3 oder Menü/Fn | Maus an/aus (linker Stick oder Steuerkreuz bewegt, A/B Links-/Rechtsklick, rechter Stick oder L1/R1 scrollt) |
+| A auf einem Textfeld | Bildschirmtastatur (öffnet sich bei Textfeldern auch von selbst) |
 | Start + Select | Beenden |
 
 Bildschirmtastatur:
