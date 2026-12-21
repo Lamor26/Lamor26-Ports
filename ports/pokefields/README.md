@@ -27,7 +27,7 @@ Unofficial community port of PokeFields, a free online monster-collecting MMO. N
 <tr><td><b>Updated</b></td><td>2026-12-21</td></tr>
 </table>
 
-MD5 <code>1ecf1c63fc90c351f98ad8dec70e030b</code>
+MD5 <code>2e9baaa017423e932156eccc5a5ea7f9</code>
 
 </div>
 
@@ -45,7 +45,7 @@ MD5 <code>1ecf1c63fc90c351f98ad8dec70e030b</code>
 <table align="center">
 <tr><th>Button</th><th>Action</th></tr>
 <tr><td>Left stick</td><td>Walk (same as the D-pad)</td></tr>
-<tr><td>L1</td><td>Run on/off (same as L3, for handhelds without sticks)</td></tr>
+<tr><td>L1 or L3</td><td>Run on/off (press once; works whatever pad buttons are bound in the game)</td></tr>
 <tr><td>A</td><td>Confirm in menus</td></tr>
 <tr><td>B</td><td>Close the open menu or window</td></tr>
 <tr><td>X / Y / Select</td><td>Bag / Pokémon / Map</td></tr>

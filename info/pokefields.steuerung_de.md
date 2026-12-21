@@ -3,7 +3,7 @@ Die Gamepad-Steuerung des Spiels, dazu:
 | Taste | Aktion |
 |--|--|
 | Linker Stick | Laufen (wie das D-Pad) |
-| L1 | Rennen an/aus (wie L3, für Handhelds ohne Sticks) |
+| L1 oder L3 | Rennen an/aus (einmal drücken; geht unabhängig von der Tastenbelegung im Spiel) |
 | A | Bestätigen in Menüs |
 | B | Offenes Menü oder Fenster schließen |
 | X / Y / Select | Tasche / Pokémon / Karte |

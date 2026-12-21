@@ -27,7 +27,7 @@ Inoffizieller Community-Port von PokeFields, einem kostenlosen Online-MMO zum Sa
 <tr><td><b>Aktualisiert</b></td><td>21.12.2026</td></tr>
 </table>
 
-MD5 <code>1ecf1c63fc90c351f98ad8dec70e030b</code>
+MD5 <code>2e9baaa017423e932156eccc5a5ea7f9</code>
 
 </div>
 
@@ -45,7 +45,7 @@ MD5 <code>1ecf1c63fc90c351f98ad8dec70e030b</code>
 <table align="center">
 <tr><th>Taste</th><th>Aktion</th></tr>
 <tr><td>Linker Stick</td><td>Laufen (wie das D-Pad)</td></tr>
-<tr><td>L1</td><td>Rennen an/aus (wie L3, für Handhelds ohne Sticks)</td></tr>
+<tr><td>L1 oder L3</td><td>Rennen an/aus (einmal drücken; geht unabhängig von der Tastenbelegung im Spiel)</td></tr>
 <tr><td>A</td><td>Bestätigen in Menüs</td></tr>
 <tr><td>B</td><td>Offenes Menü oder Fenster schließen</td></tr>
 <tr><td>X / Y / Select</td><td>Tasche / Pokémon / Karte</td></tr>
